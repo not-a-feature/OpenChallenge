@@ -5,7 +5,7 @@ description = "Archive validation and reproducible string comparison for OpenCha
 requires-python = ">=3.12"
 dependencies = [
     "psycopg[binary]>=3.3.6,<4",
-    "rapidfuzz>=3.14.6,<4",
+    "rapidfuzz>=3.14.6,<5",
 ]
 
 [dependency-groups]
