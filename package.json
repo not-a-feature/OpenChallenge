@@ -39,7 +39,7 @@
     "drizzle-orm": "^0.45.4",
     "marked": "^18.1.2",
     "pg": "^8.23.1",
-    "sanitize-html": "^2.18.1",
+    "sanitize-html": "^2.18.2",
     "tsx": "^4.23.15"
   },
   "devDependencies": {
